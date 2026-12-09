@@ -113,3 +113,20 @@ whoami:
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0E7490,100:0D1117&height=90&section=footer" width="100%" alt="Footer Wave" />
+
+
+---
+
+### 💼 Freelance & Client Work
+
+> Client builds shipped solo, end to end, 2025 – present. Source stays private; live sites and case studies are on my [portfolio](https://ashishcys.cyou/#freelance).
+>
+> | Project | What it does | Stack | Live |
+> | :--- | :--- | :--- | :--- |
+> | 🎓 **Sri Prayag Classes** | Coaching-institute PWA: installable app shell, offline-first service worker, JEE/NEET course taxonomy, student sign-in portal & WhatsApp enrollment | `Service Worker` `Vanilla JS` `Cloudflare` | [Live](https://sriprayagclasses.com/) |
+> | 🧱 **WebMaker** | No-code website builder: 10+ responsive templates with live previews, section variants, brand style controls & production-ready React/Next.js + Tailwind export | `Next.js 16` `Firebase` `Cloudinary` `Tailwind 4` | [Live](https://www.webmaker.bond/) |
+> | 🦷 **Gupta Dental Care** | Clinic site as a conversion funnel: symptom-to-booking flow, IntersectionObserver reveals & schema.org local-business markup for local SEO | `Bootstrap 5` `Local SEO` `WebP` | [Live](https://guptadentalcare.cyou/) |
+> | 📚 **Kashyap Tutorial** | Course & results portal on the Vercel edge: static multi-page routes, exam-year results model, demo-booking funnel & dual-domain DNS setup | `Vercel Edge` `DNS/CNAME` `Core Web Vitals` | [Live](https://kashyap-tutorial.vercel.app/) |
+> | 📈 **Infinity Classes** | Institute site with mock-test analytics: client-side weak-area diagnostics from attempt data, study-material distribution & accessible UI | `Vercel Edge` `Analytics UI` `Accessibility` | [Live](https://infinity-classes-one.vercel.app/) |
+>
+> ---
