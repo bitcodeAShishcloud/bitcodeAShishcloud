@@ -103,7 +103,7 @@ whoami:
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=bitcodeAShishcloud&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bitcodeAShishcloud&theme=github_dark&utcOffset=5.5" alt="Productive Time" height="175" />
 
 <br/>
 
