@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.ashishcys.cyou/">
+<a href="https://ashishcys.cyou/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=760&height=95&lines=Hi%2C+I'm+Ashish+Gupta+(%40bitcodeAShishcloud);Cyber+Security+%E2%80%A2+AI+Systems+%E2%80%A2+Full-Stack+Builder" alt="Typing SVG" />
 </a>
 
@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ashishcys.cyou-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://www.ashishcys.cyou/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ashishcys.cyou-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://ashishcys.cyou/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-gupta-037973259/)
 [![Resume](https://img.shields.io/badge/Resume-View_Doc-10B981?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/e/2PACX-1vRSxngFM1nfzOhgb7wWJaqsN7FS6lgv8Fdh0UUuuYAfLS4siboHQsTRL-bdKhMAl7VlqvKa9_uXfxyY/pub)
 [![Email](https://img.shields.io/badge/Email-agupta38160%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agupta38160@gmail.com)
