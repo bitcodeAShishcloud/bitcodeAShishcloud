@@ -1,15 +1,16 @@
 <div align="center">
 
-<a href="https://ashishcys01.vercel.app">
+<a href="https://www.ashishcys.cyou/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=760&height=95&lines=Hi%2C+I'm+Ashish+Gupta+(%40bitcodeAShishcloud);Cyber+Security+%E2%80%A2+AI+Systems+%E2%80%A2+Full-Stack+Builder" alt="Typing SVG" />
 </a>
 
-**B.Tech CSE (Cyber Security) @ NIET Greater Noida**  
+**B.Tech CSE (Cyber Security) @ NIET Greater Noida**
+<br/>
 *Building security-first AI systems, local LLM tooling, and hardened full-stack web apps.*
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ashishcys01.vercel.app-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://ashishcys01.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ashishcys.cyou-00D4FF?style=for-the-badge&logo=vercel&logoColor=white)](https://www.ashishcys.cyou/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish_Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-gupta-037973259/)
 [![Resume](https://img.shields.io/badge/Resume-View_Doc-10B981?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/e/2PACX-1vRSxngFM1nfzOhgb7wWJaqsN7FS6lgv8Fdh0UUuuYAfLS4siboHQsTRL-bdKhMAl7VlqvKa9_uXfxyY/pub)
 [![Email](https://img.shields.io/badge/Email-agupta38160%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agupta38160@gmail.com)
@@ -52,7 +53,8 @@ whoami:
 
 <div align="center">
 
-**Languages & Frameworks**  
+**Languages & Frameworks**
+<br/>
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -62,7 +64,10 @@ whoami:
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Cyber Security & AI / Infra**  
+<br/>
+
+**Cyber Security & AI / Infra**
+<br/>
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
