@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://ashishcys.cyou/">
-  <img src="https://raw.githubusercontent.com/bitcodeAShishcloud/bitcodeAShishcloud/main/assets/hero.svg" width="100%" alt="Ashish Gupta Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:00D4FF&height=190&section=header&text=Ashish%20Gupta&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Cyber%20Security%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Full-Stack%20Builder&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Ashish Gupta Banner" />
 </a>
 
 <a href="https://ashishcys.cyou/">
