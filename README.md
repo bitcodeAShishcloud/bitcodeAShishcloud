@@ -129,4 +129,4 @@ whoami:
 > | 📚 **Kashyap Tutorial** | Course & results portal on the Vercel edge: static multi-page routes, exam-year results model, demo-booking funnel & dual-domain DNS setup | `Vercel Edge` `DNS/CNAME` `Core Web Vitals` | [Live](https://kashyap-tutorial.vercel.app/) |
 > | 📈 **Infinity Classes** | Institute site with mock-test analytics: client-side weak-area diagnostics from attempt data, study-material distribution & accessible UI | `Vercel Edge` `Analytics UI` `Accessibility` | [Live](https://infinity-classes-one.vercel.app/) |
 >
-> ---
+> ---<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bitcodeAShishcloud&theme=github_dark" alt="GitHub Profile Summary" width="100%" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bitcodeAShishcloud&theme=github_dark" alt="Top Languages" height="175" />
