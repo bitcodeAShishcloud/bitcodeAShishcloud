@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Ashish Gupta - Cyber Security, AI Systems, Full-Stack Builder">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0D1117"/>
-      <stop offset="0.5" stop-color="#0E7490"/>
-      <stop offset="1" stop-color="#00D4FF"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="0.45" stop-color="#00D4FF" stop-opacity="0.9"/>
-      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="1"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
+    <defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#00D4FF"/>
+                  <stop offset="0.55" stop-color="#0E7490"/>
+                  <stop offset="1" stop-color="#0D1117"/>
+          </linearGradient>
+          <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+                  <stop offset="0.4" stop-color="#FFFFFF" stop-opacity="0.55"/>
+                  <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="1"/>
+                  <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0.55"/>
+                  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+          </linearGradient>
+    </defs>
 
-  <rect width="1000" height="190" fill="url(#bg)"/>
+    <rect width="1000" height="190" fill="url(#bg)"/>
 
-  <!-- Name: jet black with a right-to-left shine sweep every 4s -->
-  <text x="500" y="92" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="1" fill="#000000" stroke="#E6F7FF" stroke-width="1.2" paint-order="stroke">Ashish Gupta</text>
+    <text x="500" y="92" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="1" fill="#000000">Ashish Gupta</text>
 
-  <rect x="-320" y="48" width="260" height="60" fill="url(#shine)" opacity="0.85">
-    <animate attributeName="x" values="1120;-380" dur="4s" repeatCount="indefinite" begin="0.5s"/>
-  </rect>
+    <rect x="-320" y="46" width="280" height="64" fill="url(#shine)" opacity="0.9">
+          <animate attributeName="x" values="1120;-400" dur="4s" repeatCount="indefinite" begin="0.5s" calcMode="spline" keySplines="0.4 0 0.2 1" keyTimes="0;1"/>
+    </rect>
 
-  <text x="500" y="136" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="17" fill="#E6F7FF" opacity="0.92">Cyber Security &#8226; AI Systems &#8226; Full-Stack Builder</text>
+    <text x="500" y="136" text-anchor="middle" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="17" fill="#E6F7FF" opacity="0.95">Cyber Security &#8226; AI Systems &#8226; Full-Stack Builder</text>
 </svg>
